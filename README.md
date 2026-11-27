@@ -36,12 +36,3 @@ mvn verify
 
 Depois, abra `target/site/jacoco/index.html` no navegador para consultar o
 relatório.
-
-## Estrutura do projeto
-
-```text
-src/
-├── main/java/ResultadoAluno.java
-└── test/java/ResultadoAlunoTest.java
-pom.xml
-```
