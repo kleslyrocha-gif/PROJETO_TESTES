@@ -1,5 +1,7 @@
 # ProjetoTestes
 
+**Aluna:** Klesly de Souza Rocha
+
 Aplicação Java simples para calcular e classificar o desempenho de um aluno e
 verificar se ele foi aprovado. O projeto usa Maven e contém testes automatizados
 com JUnit 5.
